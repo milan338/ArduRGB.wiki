@@ -5,6 +5,12 @@ Obtaining information about what effect to set is handled by the current communi
 
 An effect is comprise of two files - the header file, containing the declaration, and the c++ file, containing the implementation.
 
+### Sections
+
+- [The Declaration](#the-declaration)
+- [The Implementation](#the-implementation)
+- [Registering the Effect](#registering-the-effect)
+
 ## The Declaration
 
 Before declaring your effect, remember to add an include guard.
@@ -55,3 +61,9 @@ void EffectName::run()
 {
 }
 ```
+
+## Registering the Effect
+
+To register the effect, just take your `.h` and your `.cpp` files, and place them in `src/effects`.
+
+That's it! The [preprocessor](https://github.com/milan338/ArduRGB/blob/master/scripts/preprocessor.py) handles the rest for you.
