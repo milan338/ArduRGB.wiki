@@ -4,8 +4,8 @@ The [preprocessor](https://github.com/milan338/ArduRGB/blob/master/scripts/prepr
 
 ### Sections
 
-- [Regular Parameters]
-- [Global Parameters]
+- [Regular Parameters](#regular-parameters)
+- [Global Parameters](#global-parameters)
 
 ## Regular Parameters
 
