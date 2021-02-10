@@ -7,6 +7,8 @@ An effect is comprise of two files - the header file, containing the declaration
 
 **Remember that only certain [[effect parameters | Effect Parameters]] are allowed.**
 
+**`Fastled.show()` is called within the main loop and should not be called within an effect.**
+
 ### Sections
 
 - [The Declaration](#the-declaration)
