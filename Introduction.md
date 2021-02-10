@@ -5,6 +5,8 @@ Obtaining information about what effect to set is handled by the current communi
 
 An effect is comprise of two files - the header file, containing the declaration, and the c++ file, containing the implementation.
 
+**Remember that only certain [[effect parameters | Effect Parameters]] are allowed.**
+
 ### Sections
 
 - [The Declaration](#the-declaration)
@@ -44,7 +46,7 @@ public:
 };
 ```
 Remember to make the `run` method public; this is the method that is called to actually run your effect.
-*You'll later setup the parameters for this method. You can only use specific parameters.*
+*You'll later setup the parameters for this method. You can only use [[specific parameters | Effect Parameters]].*
 
 ## The Implementation
 
