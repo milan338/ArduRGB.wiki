@@ -87,6 +87,7 @@ This example is from the [`fade_black` effect](https://github.com/milan338/ArduR
 #include <FastLED.h>
 #include <definitions.h>
 
+// Register effect
 #define FADEBLACK EFFECT
 
 class FadeBlack
