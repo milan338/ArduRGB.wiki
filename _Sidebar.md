@@ -19,3 +19,7 @@
 - [[Animated Effects | Animated Effects]]
 
 ### Creating Communication Interfaces
+
+- [[Reading Messages | Reading Messages]]
+- [[Writing Message | Wiring Messages]]
+- [[Registering the Interface | Registering the Interface]]
