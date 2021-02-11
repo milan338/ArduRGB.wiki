@@ -21,5 +21,5 @@
 ### Creating Communication Interfaces
 
 - [[Reading Messages | Reading Messages]]
-- [[Writing Message | Wiring Messages]]
+- [[Writing Message | Writing Messages]]
 - [[Registering the Interface | Registering the Interface]]
